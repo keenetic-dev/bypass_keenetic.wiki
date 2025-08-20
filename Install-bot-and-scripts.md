@@ -13,8 +13,8 @@
 
 ### 2. Устанавливаем и настраиваем бота.
 
-* `curl -o /opt/etc/bot.py https://raw.githubusercontent.com/ziwork/bypass_keenetic/main/bot.py`
-* `curl -o /opt/etc/bot_config.py https://raw.githubusercontent.com/ziwork/bypass_keenetic/main/bot_config.py`
+* `curl -o /opt/etc/bot.py https://raw.githubusercontent.com/keenetic-dev/bypass_keenetic/main/bot.py`
+* `curl -o /opt/etc/bot_config.py https://raw.githubusercontent.com/keenetic-dev/bypass_keenetic/main/bot_config.py`
 * `mcedit /opt/etc/bot_config.py`
 
 ### 3. В редакторе нашего бота нам необходимо:
