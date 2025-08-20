@@ -1,9 +1,9 @@
 Welcome to the bypass_keenetic wiki!
 
 # Версия бота: 2.2.0 от 01.10.2023
-* [Установка Entware и подготовка](https://github.com/ziwork/bypass_keenetic/wiki/Install-Entware-and-Preparation)
-* [Установка бота и скриптов](https://github.com/ziwork/bypass_keenetic/wiki/Install-bot-and-scripts)
-* [Обновление бота и скриптов](https://github.com/ziwork/bypass_keenetic/wiki/Update-bot-and-scripts)
+* [Установка Entware и подготовка](https://github.com/keenetic-dev/bypass_keenetic/wiki/Install-Entware-and-Preparation)
+* [Установка бота и скриптов](https://github.com/keenetic-dev/bypass_keenetic/wiki/Install-bot-and-scripts)
+* [Обновление бота и скриптов](https://github.com/keenetic-dev/bypass_keenetic/wiki/Update-bot-and-scripts)
 
 Итак, зачем нужен этот обход блокировок:
 * Для захода на необходимые сайты, которые блокируются в любой конкретной стране.
